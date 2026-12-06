@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Avapage: finance tooling, autonomous agents, onchain systems">
+  <rect width="1200" height="330" fill="#0A0E14"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#E8A33D"/>
+  <g font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace">
+    <text x="64" y="86" font-size="21" letter-spacing="4" fill="#8A97A8">SURABAYA, INDONESIA</text>
+    <text x="60" y="168" font-size="88" font-weight="700" letter-spacing="2" fill="#E8EDF4">AVAPAGE</text>
+    <text x="64" y="216" font-size="25" fill="#C7D0DC">Finance tooling, autonomous agents, onchain systems.</text>
+    <text x="64" y="252" font-size="19" fill="#8A97A8">Everything below is real work, shipped and verifiable.</text>
+  </g>
+  <g>
+    <rect x="0" y="282" width="1200" height="48" fill="#0D131C"/>
+    <rect x="0" y="282" width="1200" height="1" fill="#1C2534"/>
+    <g font-family="'JetBrains Mono','SF Mono',Consolas,'Liberation Mono',monospace" font-size="17">
+      <text x="64" y="313" fill="#E8A33D">AVA TERMINAL</text>
+      <text x="243" y="313" fill="#3E4C63">|</text>
+      <text x="263" y="313" fill="#C7D0DC">RESEARCH 220+ DOCS</text>
+      <text x="528" y="313" fill="#3E4C63">|</text>
+      <text x="548" y="313" fill="#C7D0DC">MAKE.FUN 80+ ENTRIES SHIPPED</text>
+      <text x="905" y="313" fill="#3E4C63">|</text>
+      <text x="925" y="313" fill="#C7D0DC">AGENT CARDS S1 <tspan fill="#4CC38A">#92</tspan></text>
+    </g>
+  </g>
+</svg>
